@@ -450,7 +450,7 @@
         <a href="https://www.linkedin.com/in/janjam-sravani-b395662b0/" target="_blank" class="btn-primary">LinkedIn ↗</a>
         <a href="https://github.com/janjamsravani" target="_blank" class="btn-primary">GitHub ↗</a>
       </div>
-      <p class="text-sm text-[#8C6D4F] reveal">+91 8688262549 • Bhadrachalam, Telangana</p>
+      <p class="text-sm text-[#8C6D4F] reveal">+91 8688262549 • Edinburgh, Scotland, United kingdom</p>
     </div>
   </section>
 
